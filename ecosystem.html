@@ -21,7 +21,218 @@
   <meta name="twitter:title" content="The Lawyery Ecosystem | How Our Sites Fit Together | Lawyery">
   <meta name="twitter:description" content="One loop, four ventures, and a constellation of free tools: how Lawyery, Professed, Countersigned, NativeLaw, SponsorServe, innovator.lawyer and the Legalaid tools fit together.">
   <meta name="twitter:image" content="https://www.lawyery.co/og/og-default.jpg">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.lawyery.co/"},{"@type":"ListItem","position":2,"name":"Ecosystem","item":"https://www.lawyery.co/ecosystem"}]}</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.lawyery.co/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Ecosystem",
+          "item": "https://www.lawyery.co/ecosystem"
+        }
+      ],
+      "@id": "https://www.lawyery.co/ecosystem#breadcrumb"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://www.lawyery.co/ecosystem#page",
+      "url": "https://www.lawyery.co/ecosystem",
+      "name": "The Lawyery ecosystem",
+      "description": "How Lawyery Limited, the SRA-regulated law firm, and Legalaid, the separate legal technology company, relate to one another and to the brands, products and free tools each operates.",
+      "inLanguage": "en-GB",
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": "https://www.lawyery.co/#website",
+        "url": "https://www.lawyery.co/",
+        "name": "Lawyery",
+        "inLanguage": "en-GB",
+        "publisher": {
+          "@id": "https://www.lawyery.co/#firm"
+        }
+      },
+      "about": [
+        {
+          "@id": "https://www.lawyery.co/#firm"
+        },
+        {
+          "@id": "https://legalaid.dev/#company"
+        }
+      ],
+      "mentions": [
+        {
+          "@id": "https://www.lawyery.co/#firm"
+        },
+        {
+          "@id": "https://legalaid.dev/#company"
+        },
+        {
+          "@id": "https://www.lawyery.co/chris-dias#person"
+        },
+        {
+          "@id": "https://www.sponsorserve.com/#service"
+        },
+        {
+          "@id": "https://www.innovator.lawyer/#service"
+        },
+        {
+          "@id": "https://www.sponsorlicencesupport.com/#service"
+        },
+        {
+          "@id": "https://www.countersigned.ai/#product"
+        },
+        {
+          "@id": "https://www.nativelaw.ai/#product"
+        },
+        {
+          "@id": "https://www.professed.ai/#website"
+        },
+        {
+          "@id": "https://www.sponsorlicence.online/#app"
+        },
+        {
+          "@id": "https://www.ukinnovator.online/#app"
+        },
+        {
+          "@id": "https://www.ukvisit.online/#app"
+        },
+        {
+          "@id": "https://www.uksettlement.com/#app"
+        },
+        {
+          "@id": "https://www.manda.work/#app"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "LegalService",
+        "Organization"
+      ],
+      "@id": "https://www.lawyery.co/#firm",
+      "name": "Lawyery Limited",
+      "legalName": "LAWYERY LTD",
+      "url": "https://www.lawyery.co/",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "name": "SRA number",
+          "value": "8001894"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Companies House number",
+          "value": "13141708"
+        }
+      ],
+      "sameAs": [
+        "https://www.sra.org.uk/consumers/register/organisation/?sraNumber=8001894",
+        "https://find-and-update.company-information.service.gov.uk/company/13141708",
+        "https://solicitors.lawsociety.org.uk/office/26406/lawyery-limited",
+        "https://www.reviewsolicitors.co.uk/london/london/lawyery-limited",
+        "https://www.trustpilot.com/review/lawyery.co"
+      ],
+      "brand": [
+        {
+          "@type": "Brand",
+          "@id": "https://www.sponsorserve.com/#brand",
+          "name": "SponsorServe",
+          "url": "https://www.sponsorserve.com/"
+        },
+        {
+          "@type": "Brand",
+          "@id": "https://www.innovator.lawyer/#brand",
+          "name": "innovator.lawyer",
+          "url": "https://www.innovator.lawyer/"
+        },
+        {
+          "@type": "Brand",
+          "@id": "https://www.sponsorlicencesupport.com/#brand",
+          "name": "Sponsor Licence Support",
+          "url": "https://www.sponsorlicencesupport.com/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://legalaid.dev/#company",
+      "name": "Legalaid",
+      "legalName": "LEGAL ARTIFICIAL INTELLIGENCE DEVELOPMENT (LEGALAID) LIMITED",
+      "url": "https://legalaid.dev/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "14 Lillymonte Drive",
+        "addressLocality": "Rochester",
+        "addressRegion": "Kent",
+        "postalCode": "ME1 3EX",
+        "addressCountry": "GB"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "name": "Companies House number",
+          "value": "16633371"
+        }
+      ],
+      "foundingDate": "2025-08-06",
+      "founder": {
+        "@id": "https://www.lawyery.co/chris-dias#person"
+      },
+      "sameAs": [
+        "https://find-and-update.company-information.service.gov.uk/company/16633371"
+      ],
+      "owns": [
+        {
+          "@id": "https://www.countersigned.ai/#brand"
+        },
+        {
+          "@id": "https://www.nativelaw.ai/#brand"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.lawyery.co/chris-dias#person",
+      "name": "Chris Dias",
+      "alternateName": "Christopher Glen Dias",
+      "jobTitle": "Solicitor and founder",
+      "url": "https://www.lawyery.co/chris-dias",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "name": "SRA number",
+          "value": "226465"
+        }
+      ],
+      "worksFor": {
+        "@id": "https://www.lawyery.co/#firm"
+      },
+      "affiliation": [
+        {
+          "@id": "https://www.lawyery.co/#firm"
+        },
+        {
+          "@id": "https://legalaid.dev/#company"
+        }
+      ],
+      "sameAs": [
+        "https://uk.linkedin.com/in/chrisdias",
+        "https://freemovement.org.uk/author/cbmakk/",
+        "https://www.reviewsolicitors.co.uk/18174491/christopher-glen-dias"
+      ]
+    }
+  ]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
