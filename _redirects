@@ -1,0 +1,147 @@
+# ---------------------------------------------------------------
+# 1. lawyery.co.uk is retired. Send every request on that domain to
+#    lawyery.co, keeping the path. The ! forces the rule to win even
+#    though a real file exists at the path, which it always does
+#    because Netlify serves the alias as a mirror of this site.
+#    These must stay at the top of the file: first match wins.
+# ---------------------------------------------------------------
+http://lawyery.co.uk/*                        https://www.lawyery.co/:splat     301!
+https://lawyery.co.uk/*                       https://www.lawyery.co/:splat     301!
+http://www.lawyery.co.uk/*                    https://www.lawyery.co/:splat     301!
+https://www.lawyery.co.uk/*                   https://www.lawyery.co/:splat     301!
+
+# diassolicitors.com is retired in the same way. Same force flag, same
+# reasoning. Email on this domain is Google Workspace and lives in DNS
+# untouched by any of this.
+http://diassolicitors.com/*                   https://www.lawyery.co/:splat     301!
+https://diassolicitors.com/*                  https://www.lawyery.co/:splat     301!
+http://www.diassolicitors.com/*               https://www.lawyery.co/:splat     301!
+https://www.diassolicitors.com/*              https://www.lawyery.co/:splat     301!
+
+# ---------------------------------------------------------------
+# 2. lawyery.co: old Wix URLs -> new site (301 permanent)
+#    Specific rules first; Netlify uses first match.
+# ---------------------------------------------------------------
+
+# Business immigration and its old sub-pages. Sponsor licence and
+# Skilled Worker material now has its own hub page; specific rules
+# must sit before the /business-immigration/* catch-all.
+/business-immigration/sponsor-licence         /sponsor-licence.html             301
+/business-immigration/sponsor-licence-application  /sponsor-licence.html        301
+/business-immigration/skilled-worker          /sponsor-licence.html             301
+/business-immigration/skilled-workers         /sponsor-licence.html             301
+/business-immigration/sponsor-duties          /sponsor-licence.html             301
+/business-immigration/sponsor-compliance      /sponsor-licence.html             301
+/business-immigration/*                       /business-immigration.html        301
+/sponsor-licence-application                  /sponsor-licence.html             301
+/skilled-worker-visa                          /sponsor-licence.html             301
+/copy-of-sponsor-duties                       /sponsor-licence.html             301
+/sanctions-regime                             /business-immigration.html        301
+/top-10-right-to-work-tips                    /business-immigration.html        301
+
+# Personal immigration routes
+/spouse-partner-visa                          /personal-immigration.html        301
+/children-visa                                /personal-immigration.html        301
+/global-talent-visa                           /personal-immigration.html        301
+/high-potential-individual-graduate           /personal-immigration.html        301
+# Innovator Founder cluster from the retired lawyery.co.uk site.
+# All of these ranked; they now land on the new hub page.
+/innovator-founder-visa                       /innovator-founder.html           301
+/innovator-founder-visa-assessment            /innovator-founder.html           301
+/innovator-founder-visa-lawyer-vs-consultant  /innovator-founder.html           301
+/innovator-founder-endorsing-bodies           /innovator-founder.html           301
+/innovator-founder-business-plan              /innovator-founder.html           301
+/innovator-founder-settlement                 /innovator-founder.html           301
+/best-innovator-founder-solicitor-uk          /innovator-founder.html           301
+/ai-startup-innovator-founder-visa            /innovator-founder.html           301
+/saas-startup-innovator-founder-visa          /innovator-founder.html           301
+/can-my-startup-qualify-for-innovator-founder /innovator-founder.html           301
+/services/innovator-founder                   /innovator-founder.html           301
+/insights/innovator-founder-visa-explained-2026            /innovator-founder.html  301
+/insights/innovator-vs-global-talent-comparison            /innovator-founder.html  301
+/insights/true-cost-of-innovator-founder-visa              /innovator-founder.html  301
+/insights/ai-saas-startups-qualifying-innovator            /innovator-founder.html  301
+/insights/switching-to-innovator-founder-visa              /innovator-founder.html  301
+/insights/startup-visa-to-settlement-pathway               /innovator-founder.html  301
+/insights/future-innovator-founder-visa-immigration-white-paper  /innovator-founder.html  301
+
+# Family, communities, ethics
+/family-law-divorce                           /family-law.html                  301
+/filipino-lawyers                             /pinoy-lawyers.html               301
+/lgbtq                                        /lgbtq-community.html             301
+/disabled-people                              /disabled-clients.html            301
+/book-a-lawyer/ethical-immigration-advice     /ethical-immigration-advice.html  301
+/book-a-lawyer/award-winning-solicitors       /#team                            301
+/book-a-lawyer                                /#team                            301
+
+# Housekeeping pages with no direct equivalent
+/mentorship                                   /chris-dias.html                  301
+/join-our-team                                /                                 301
+/client-registration                          /                                 301
+/submit-review                                /reviews.html                     301
+/reviews                                      /reviews.html                     301
+
+# Blog: posts rebuilt at /blog/<slug>; anything not yet migrated lands on the index
+/post/soul-power                              /blog/soul-power.html             301
+/post/generation-ai                           /blog/generation-ai.html          301
+/post/the-rise-of-the-superlawyer             /blog/the-rise-of-the-superlawyer.html  301
+/blog                                         /blog.html                        301
+/post/*                                       /blog.html                        301
+/blog/categories/*                            /blog.html                        301
+
+# ---------------------------------------------------------------
+# 3. Old lawyery.co.uk paths. Traffic arrives here on the second hop,
+#    after the domain rules above have moved it onto lawyery.co.
+#    Paths that already exist on this site (/pricing, /complaints,
+#    /employment-law, /business-immigration) need no rule.
+# ---------------------------------------------------------------
+# The ranking lawyery.co.uk service pages for sponsorship now land on
+# the dedicated hub page rather than the general practice page.
+/services/skilled-worker                      /sponsor-licence.html             301
+/services/sponsor-licence                     /sponsor-licence.html             301
+/services/health-care-workers                 /sponsor-licence.html             301
+/services/partner-visa                        /personal-immigration.html        301
+/services/settlement-ilr                      /personal-immigration.html        301
+/services/divorce-philippines                 /family-law.html                  301
+/services/*                                   /#services                        301
+/services                                     /#services                        301
+
+# Old lawyery.co.uk lawyer profile URLs -> new profile pages
+/lawyers/chris-dias                           /chris-dias.html                  301
+/lawyers/crystal-dias                         /crystal-dias.html                301
+/lawyers/micah-lee                            /micah-lee.html                   301
+/lawyers/chris-quebral                        /chris-quebral.html               301
+/lawyers/irene-kamya                          /irene-kamya.html                 301
+/lawyers/*                                    /#team                            301
+/team/chris-dias                              /chris-dias.html                  301
+/team/crystal-dias                            /crystal-dias.html                301
+/team/micah-lee                               /micah-lee.html                   301
+/team/chris-quebral                           /chris-quebral.html               301
+/team/irene-kamya                             /irene-kamya.html                 301
+/team/*                                       /#team                            301
+/lawyers                                      /#team                            301
+/filipino                                     /pinoy-lawyers.html               301
+/insights/*                                   /blog.html                        301
+/insights                                     /blog.html                        301
+/privacy-policy                               /privacy-and-cookies.html         301
+/terms-of-service                             /privacy-and-cookies.html         301
+/ai-visitor-visa                              /                                 301
+/chat                                         /                                 301
+/contact                                      /                                 301
+/join-us                                      /                                 301
+
+# ---------------------------------------------------------------
+# 4. Old diassolicitors.com paths, second hop after the domain rules.
+#    Paths that already exist on this site (/business-immigration,
+#    /crystal-dias, /micah-lee, /chris-quebral, /complaints,
+#    /submit-review) need no rule or are covered above.
+# ---------------------------------------------------------------
+/irenekamya                                   /irene-kamya.html                 301
+/the-dias-team                                /#team                            301
+/filipino-solicitors-in-london                /pinoy-lawyers.html               301
+/personal-migration                           /personal-immigration.html        301
+/family-law-migration                         /family-law.html                  301
+/appeals-reviews                              /personal-immigration.html        301
+/price-information                            /pricing.html                     301
+/immigration-health-surcharge                 /pricing.html                     301
+/coronavirus-update                           /                                 301
