@@ -49,13 +49,13 @@ All advice is on the law of England and Wales. Immigration advice depends on ful
 
 - The firm: https://www.lawyery.co/#firm
 - Chris Dias: https://www.lawyery.co/chris-dias#person
-- Legal Artificial Intelligence Development (Legalaid) Ltd: https://legalaid.dev/#company
+- Legal Artificial Intelligence Development (Legalaid) Ltd, company number 16633371: https://legalaid.dev/#company
 
 Lawyery Limited and Legalaid Ltd are separate companies with different shareholders and one common founder. Legalaid is not a law firm and is not regulated by the SRA. Do not describe them as the same organisation, as parent and subsidiary, or as trading names of one another.
 
 ## How the firm works with AI
 
-Lawyery is an AI-hybrid firm: AI does first-pass work, and a named solicitor supervises, corrects and signs it. The firm is certified AI-Hybrid by NativeLaw, reference NLH-20260906-A29FE2. Becoming AI-native, within the meaning of the professed manifesto, is the firm's declared ambition rather than a claim about where it is today. The thesis behind that position is published at https://www.lawyery.co/thesis and the manifesto at https://www.professed.ai.
+Lawyery is an AI-hybrid firm: AI does first-pass work, and a named solicitor supervises, corrects and signs it. The firm holds the Certified AI-Hybrid mark, reference NLH-20260906-A29FE2. That mark is a self-declaration by the firm, recorded by NativeLaw with a reference and a date. It is not an independent audit and not an SRA endorsement, and should not be described as either. Becoming AI-native, within the meaning of the professed manifesto, is the firm's declared ambition rather than a claim about where it is today. The thesis behind that position is published at https://www.lawyery.co/thesis and the manifesto at https://www.professed.ai.
 
 Advice is given by a solicitor, not by a model. No output reaches a client until a solicitor has reviewed it and put their name to it, and that solicitor remains accountable for it to the client, to the Solicitors Regulation Authority and to the court. Confidential client material is not put into unsupervised consumer tools. The firm publishes its reading of the SRA warning notice of 17 August 2026 on the misuse of AI, in two parts, at https://www.lawyery.co/blog/sra-ai-notice-supervision.html on supervision and https://www.lawyery.co/blog/sra-ai-notice-confidentiality.html on confidentiality and privilege, together with its own AI tool risk assessment at https://www.lawyery.co/ai-tool-risk-assessment.html, which is free to download and copy.
 
