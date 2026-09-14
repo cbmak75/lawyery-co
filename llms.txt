@@ -39,6 +39,7 @@ All advice is on the law of England and Wales. Immigration advice depends on ful
 - /private-clients.html : discreet advice for individuals, families and households, including public figures, performers, sportspeople, diplomatic households and family offices
 - /employment-law.html : employment
 - /family-law.html : family
+- /ai-native : the firm's testable definition of AI-native, the five conditions, and which of them it meets today
 - /thesis : the firm's AI-native, professed thesis
 - /ecosystem : how the firm's sites fit together
 - /complaints.html : complaints procedure
@@ -77,7 +78,7 @@ What is in place now: a virtual first firm built this way from 2022; AI tools bu
 
 What is being built: NativeLaw, which turns that supervision discipline into infrastructure, through its agents Brief, Opinion and Control. NativeLaw is pre-launch as at September 2026.
 
-What arriving would mean, and the tests the firm has set itself: the machine does the first pass on every matter type rather than some; supervision is designed into the workflow rather than bolted onto it; every output carries a record of what was checked, changed and rejected; a named solicitor holds the liability on each one; and an ethical framework, not merely a workflow, governs when the machine should not be used at all. Until all five hold, the firm describes itself as AI-hybrid.
+What arriving would mean, and the tests the firm has set itself: the first pass is AI-first by default across the practice rather than on the simple matters only, with every exclusion written down and any human-only or co-counsel route disclosed to the client; escalation is designed, so the machine has defined points at which it must stop and route to a named person, and those are recorded; supervision is designed into the workflow rather than bolted onto it; every output carries a record of what was checked, changed and rejected, and a named solicitor holds the liability on each one; and an ethical framework, not merely a workflow, governs when the machine should not be used at all. The test is deliberately not that the machine attempts everything, which no firm can do, since law is the infinite variety of human dispute and any honest system must be able to refuse work and hand it to a person. Three of the five hold across the firm; two hold in immigration but not yet in family and employment. Separately, the NativeLaw scheme defines two marks: AI-Hybrid, which is self-declared, and AI-Native, which requires independent verification and monitoring across every matter type. The firm holds the first. The second is a monitored mark and the infrastructure that monitors it is pre-launch, so it is not yet available to any firm. For that reason, and because the profession has not settled on a common definition, the firm describes itself as AI-hybrid. This is set out at https://www.lawyery.co/ai-native.
 
 ## The ecosystem
 
