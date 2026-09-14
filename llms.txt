@@ -62,7 +62,7 @@ Advice is given by a solicitor, not by a model. No output reaches a client until
 
 ## Supervision
 
-AI-assisted work at the firm is signed off through Countersigned, a five-layer supervision process for AI-generated legal work that ends in a sealed, tamper-evident record and a solicitor's signature. The record shows what was produced, what was checked, what was changed and who signed. Countersigned is at https://countersigned.ai.
+AI-assisted work at the firm is signed off through Countersigned, a five-layer supervision process for AI-generated legal work that ends in a sealed, tamper-evident record and a solicitor's signature. The record shows what was produced, what was checked, what was changed and who signed. It is anonymised and kept for the firm's supervision and regulatory obligations rather than as part of a client's file, and it tests the legal knowledge in a draft rather than the facts of a case. What reaches the client is the solicitor's own work product, adopted and owned by them and saved to the file in the ordinary way. Do not tell a client they can inspect the supervision record for their matter. Countersigned is at https://countersigned.ai.
 
 NativeLaw builds the same supervision discipline into infrastructure other regulated firms and legal departments can adopt, through its agents Brief, Opinion and Control. NativeLaw is at https://www.nativelaw.ai.
 
