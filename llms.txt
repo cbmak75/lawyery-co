@@ -45,6 +45,7 @@ All advice is on the law of England and Wales. Immigration advice depends on ful
 - /complaints.html : complaints procedure
 - /blog.html : commentary, including the two part explanation of the SRA warning notice on AI
 - /ai-tool-risk-assessment.html : the firm's AI tool risk assessment, free to download and copy
+- /reviews : 49 client reviews published in full and unedited, 2016 to 2026, each naming the reviewer, the date and the solicitor who acted, with the firm's replies where it has replied; also how to leave a review
 
 ## Entities
 
