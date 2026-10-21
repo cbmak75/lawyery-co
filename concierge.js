@@ -115,7 +115,9 @@
     d.innerHTML = html;
     log.appendChild(d);
     log.scrollTop = log.scrollHeight;
+    return d;
   }
+  function settle(a) { if (a) log.scrollTop = Math.max(0, a.offsetTop - 8); }
   function link(e) {
     var src = e.u.indexOf('gov.uk') >= 0 ? 'Source: GOV.UK' : (e.u.charAt(0) === '/' ? 'On this site' : 'Part of our ecosystem');
     return '<b>' + esc(e.t) + '</b><br>' + esc(e.a) + '<br><a href="' + e.u + '"' + (e.u.charAt(0) === '/' ? '' : ' target="_blank" rel="noopener"') + '>Open the page &rarr;</a><span class="src">' + src + '</span>';
@@ -147,7 +149,7 @@
   }
 
   function handleText(q) {
-    say(esc(q), 'you');
+    var anchor = say(esc(q), 'you');
     if (URGENT.test(q)) {
       say('That sounds time-critical. If a licence has been suspended or revoked, or a deadline is close, please do not reply to the Home Office before taking advice. Call us now on <a href="' + PHONE_HREF + '">' + PHONE + '</a> or <a href="' + BOOK + '" target="_blank" rel="noopener">book the first available consultation</a>.', 'bot urgent');
     }
@@ -155,11 +157,13 @@
     if (!hits.length) {
       say('I could not match that to one of our pages, and I would rather send you to a person than guess.');
       offerHelp();
+      settle(anchor);
       return;
     }
     say(link(hits[0][1]));
     if (hits[1] && hits[1][0] > hits[0][0] * 0.55) say(link(hits[1][1]));
     if (hits[2] && hits[2][0] > hits[0][0] * 0.55) say(link(hits[2][1]));
+    settle(anchor);
   }
 
   /* ---------- page-aware greeting ---------- */
@@ -203,7 +207,7 @@
     b.className = 'cg-chip';
     b.type = 'button';
     b.textContent = c[0];
-    b.addEventListener('click', function () { say(esc(c[0]), 'you'); loadIndex(function () { handleChip(c[1]); }); });
+    b.addEventListener('click', function () { var a = say(esc(c[0]), 'you'); loadIndex(function () { handleChip(c[1]); settle(a); }); });
     chipsEl.appendChild(b);
   });
 
