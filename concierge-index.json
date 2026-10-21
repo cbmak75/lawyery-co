@@ -1,0 +1,419 @@
+{
+ "v": 1,
+ "updated": "2026-10-21",
+ "entries": [
+  {
+   "id": "home",
+   "t": "Lawyery, a modern law firm",
+   "u": "/",
+   "k": "lawyery about firm boutique london holborn slough immigration family employment ai hybrid",
+   "a": "Lawyery is a partner-led boutique practice in Holborn: business and personal immigration, family and employment law, with fixed fees and a named solicitor on every matter."
+  },
+  {
+   "id": "biz",
+   "t": "Business immigration",
+   "u": "/business-immigration",
+   "k": "employer business company hire sponsor workers recruit overseas talent compliance right to work global mobility scale-up",
+   "a": "Our business immigration practice covers sponsor licences, Skilled Worker and Health and Care sponsorship, compliance, right to work checks, Global Business Mobility and Scale-up visas, for employers from startups to PLCs."
+  },
+  {
+   "id": "spl",
+   "t": "Sponsor licence and Skilled Worker",
+   "u": "/sponsor-licence",
+   "k": "sponsor licence license sponsorship application skilled worker cos certificate sponsorship sms key personnel compliance audit revocation suspension revoked suspended defence appeal home office visit tupe share sale merger acquisition",
+   "a": "Everything sponsor licence: applications, Skilled Worker visas, compliance and duties, corporate transactions, and urgent defence when a licence is suspended or revoked. If your licence is at risk, contact us before you reply to the Home Office."
+  },
+  {
+   "id": "ihc",
+   "t": "General counsel and in-house teams",
+   "u": "/in-house-counsel",
+   "k": "general counsel in-house legal team gc company secretary compliance audit relocation extension of your team",
+   "a": "For general counsel and in-house legal teams we run sponsor licence applications, licence management, compliance audits and UK relocations as an extension of your team, on fixed fees."
+  },
+  {
+   "id": "pers",
+   "t": "Personal immigration",
+   "u": "/personal-immigration",
+   "k": "personal individual visa partner spouse family children settlement ilr citizenship appeals judicial review global talent",
+   "a": "Personal immigration: partner and family visas, Innovator Founder, Global Talent, settlement, British citizenship, administrative review, appeals and judicial review."
+  },
+  {
+   "id": "priv",
+   "t": "Private clients",
+   "u": "/private-clients",
+   "k": "private client discreet confidential public figure performer sportspeople diplomat household hnw sensitive",
+   "a": "Discreet UK immigration advice for individuals, families and households, including public figures, performers, sportspeople and diplomatic households, handled personally and quietly."
+  },
+  {
+   "id": "inf",
+   "t": "Innovator Founder visa",
+   "u": "/innovator-founder",
+   "k": "innovator founder visa startup entrepreneur business plan endorsement endorsing body innovative viable scalable settlement 70 points",
+   "a": "The Innovator Founder route, end to end: shaping the concept against the innovation, viability and scalability criteria, the business plan, endorsement, the visa, and settlement after three years. Led personally by Chris Dias."
+  },
+  {
+   "id": "ineb",
+   "t": "Innovator Founder endorsing bodies",
+   "u": "/innovator-founder-endorsing-bodies",
+   "k": "endorsing body bodies envestors innovator international endorsement cost assessment refusal",
+   "a": "A guide to the endorsing bodies open to new Innovator Founder applicants: what endorsement costs, how their assessments differ, and what refusals turn on, checked against the Home Office list."
+  },
+  {
+   "id": "emp",
+   "t": "Employment law",
+   "u": "/employment-law",
+   "k": "employment settlement agreement dismissal disciplinary grievance dispute tribunal workplace employee employer rights",
+   "a": "Employment law with an immigration perspective: settlement agreements, disciplinary and grievance matters and employment disputes, led by Chris Dias, Law Society certified in employment law."
+  },
+  {
+   "id": "fam",
+   "t": "Family law",
+   "u": "/family-law",
+   "k": "family divorce separation financial remedy children child arrangements domestic violence abuse philippine divorce recognition",
+   "a": "Family law led by Crystal Dias: divorce and separation, financial remedy, child arrangements and domestic violence support, with particular experience of Philippine divorce recognition."
+  },
+  {
+   "id": "pinoy",
+   "t": "Pinoy lawyers",
+   "u": "/pinoy-lawyers",
+   "k": "filipino pinoy tagalog ilocano philippines kababayan nurses healthcare community embassy",
+   "a": "Pinoy solicitors serving the Filipino community across the UK, advising in English, Tagalog and Ilocano: healthcare worker visas, family, settlement and more. Para sa komunidad."
+  },
+  {
+   "id": "lgbtq",
+   "t": "LGBTQ+ community",
+   "u": "/lgbtq-community",
+   "k": "lgbtq lgbt gay lesbian trans same-sex partner gender recognition inclusive asylum",
+   "a": "Safe, inclusive and expert immigration and employment law for the LGBTQ+ community, including same-sex partner visas and gender recognition issues in immigration."
+  },
+  {
+   "id": "dis",
+   "t": "Disabled clients",
+   "u": "/disabled-clients",
+   "k": "disabled disability accessible adjustments remote carer care",
+   "a": "Accessible immigration and employment law for disabled clients: remote first service and reasonable adjustments as standard."
+  },
+  {
+   "id": "eth",
+   "t": "Ethical immigration advice",
+   "u": "/ethical-immigration-advice",
+   "k": "ethics ethical best immigration lawyer 10 non-negotiables honest trust code",
+   "a": "How to choose an immigration lawyer, starting with ethics: the 10 Non-Negotiables, a code created by Chris Dias which Lawyery was the first UK firm to sign."
+  },
+  {
+   "id": "cd",
+   "t": "Chris Dias",
+   "u": "/chris-dias",
+   "k": "chris dias founder director business immigration sponsor licence innovator employment 2001 harvey credly",
+   "a": "Chris Dias co-founded Lawyery and leads business immigration: sponsor licences and revocation recovery, Skilled Worker, Global Talent and a busy Innovator Founder practice. 2026 marks his 25th year in practice."
+  },
+  {
+   "id": "cry",
+   "t": "Crystal Dias",
+   "u": "/crystal-dias",
+   "k": "crystal dias founder director family law personal immigration modern slavery trafficking nmc filipina women",
+   "a": "Crystal Dias co-founded Lawyery and leads family law and personal immigration, with specialisms in modern slavery and trafficking and NMC defence. Admitted 2003, and one of the 100 Most Influential Filipina Women in the World."
+  },
+  {
+   "id": "mic",
+   "t": "Micah Lee",
+   "u": "/micah-lee",
+   "k": "micah lee solicitor immigration family healthcare meticulous asylum masters",
+   "a": "Micah Lee practises immigration and family law, known for meticulous preparation. Daughter of Filipino NHS nurses, with a particular affinity for the healthcare visa route."
+  },
+  {
+   "id": "cq",
+   "t": "Chris Quebral",
+   "u": "/chris-quebral",
+   "k": "chris quebral solicitor appeals tribunal advocacy slough tagalog ilocano engineer",
+   "a": "Chris Quebral runs appeals and tribunal advocacy from our Slough office, advising in English, Tagalog and Ilocano."
+  },
+  {
+   "id": "ik",
+   "t": "Irene Kamya",
+   "u": "/irene-kamya",
+   "k": "irene kamya solicitor education university cas academic sponsor compliance uganda african tribunal tri-qualified scotland ireland",
+   "a": "Irene Kamya is tri-qualified in England and Wales, Ireland and Scotland: education sector immigration, academic sponsorship and CAS compliance, and immigration appeals."
+  },
+  {
+   "id": "ain",
+   "t": "Our approach to AI",
+   "u": "/ai-native",
+   "k": "ai native hybrid artificial intelligence approach stance robot machine chatgpt supervised certified mark nativelaw augmented",
+   "a": "We are certified AI-Hybrid by choice: AI is used at the lawyer's discretion, never by compulsion, a named solicitor authors and signs everything, and judgement never moves to the machine. The full explanation is on our AI-native page."
+  },
+  {
+   "id": "thesis",
+   "t": "The AI-native thesis",
+   "u": "/thesis",
+   "k": "thesis profess professed vow declaration ai native essay chris dias si super intelligence",
+   "a": "A long-form thesis by Chris Dias on the race to make law firms AI-native, what it means to profess, and why the line the machine must not cross is the signature."
+  },
+  {
+   "id": "eco",
+   "t": "The Lawyery ecosystem",
+   "u": "/ecosystem",
+   "k": "ecosystem loop ventures professed countersigned nativelaw legalaid tools sites how it fits",
+   "a": "How the four ventures fit together: Lawyery the working proof, Professed the declaration, Countersigned the supervision, NativeLaw the infrastructure, plus the free Legalaid tools."
+  },
+  {
+   "id": "price",
+   "t": "Pricing",
+   "u": "/pricing",
+   "k": "pricing price fees fixed fee cost how much quote transparency vat",
+   "a": "Our fees are fixed and published: each service page shows its price, and the pricing page sets out the detail under the SRA Transparency Rules. No hourly billing surprises."
+  },
+  {
+   "id": "comp",
+   "t": "Complaints",
+   "u": "/complaints",
+   "k": "complaint complain unhappy ombudsman procedure concern",
+   "a": "Our complaints procedure: how to raise a concern, our internal process and timescales, and your right to go to the Legal Ombudsman and the SRA."
+  },
+  {
+   "id": "rev",
+   "t": "Client reviews",
+   "u": "/reviews",
+   "k": "reviews testimonials feedback trustpilot google rating leave a review",
+   "a": "49 client reviews from 2016 to 2026, published in full and unedited, with our replies. You can also leave your own."
+  },
+  {
+   "id": "privacy",
+   "t": "Privacy and cookies",
+   "u": "/privacy-and-cookies",
+   "k": "privacy cookies gdpr data protection ico personal data rights",
+   "a": "How Lawyery handles personal data, what this site stores on your device, and your rights under the UK GDPR. This concierge runs in your browser and sends nothing anywhere."
+  },
+  {
+   "id": "blog",
+   "t": "Insights",
+   "u": "/blog",
+   "k": "blog insights articles writing commentary read",
+   "a": "Writing by our solicitors on immigration law, AI in legal practice and professional ethics."
+  },
+  {
+   "id": "bvisit",
+   "t": "Article: the visit visa",
+   "u": "/blog/uk-standard-visitor-visa",
+   "k": "visit visitor visa article guide genuine visitor refusal evidence tourism family visit",
+   "a": "Our guide to the UK Standard Visitor visa: the application is won on one question, whether the caseworker believes you will leave again. Practical evidence advice by Chris Quebral."
+  },
+  {
+   "id": "brevoc",
+   "t": "Article: challenging revocation",
+   "u": "/blog/challenging-sponsor-licence-revocation",
+   "k": "revocation revoked challenge judicial review article sponsor licence suspension",
+   "a": "Our article on challenging a sponsor licence revocation: representations, the pre-action protocol and judicial review, and why the clock matters."
+  },
+  {
+   "id": "bsra1",
+   "t": "Article: SRA on AI, supervision",
+   "u": "/blog/sra-ai-notice-supervision",
+   "k": "sra warning notice ai supervision practitioners solicitors august 2026",
+   "a": "For practitioners: the SRA's warning notice on AI misuse explained, part one, supervision."
+  },
+  {
+   "id": "bsra2",
+   "t": "Article: SRA on AI, confidentiality",
+   "u": "/blog/sra-ai-notice-confidentiality",
+   "k": "sra warning notice ai confidentiality privilege practitioners",
+   "a": "For practitioners: the SRA warning notice part two, confidentiality and privilege, with our free AI tool risk assessment."
+  },
+  {
+   "id": "brisk",
+   "t": "AI tool risk assessment",
+   "u": "/ai-tool-risk-assessment",
+   "k": "risk assessment template download pdf ai tool checklist practitioners 42001",
+   "a": "A free working template for assessing an AI tool before client data goes near it, drawn from the SRA notice, data protection law and ISO/IEC 42001."
+  },
+  {
+   "id": "sserve",
+   "t": "SponsorServe",
+   "u": "https://www.sponsorserve.com",
+   "k": "sponsorserve fixed fee sponsor licence service apply online employer",
+   "a": "SponsorServe is our dedicated fixed fee sponsor licence service: the whole application journey, priced and managed online, run by the same regulated team."
+  },
+  {
+   "id": "ilaw",
+   "t": "innovator.lawyer",
+   "u": "https://www.innovator.lawyer",
+   "k": "innovator lawyer dedicated site founder fixed fees free consultation package",
+   "a": "Our Innovator Founder practice has its own home at innovator.lawyer, with the full fixed fee menu and a free 20 minute consultation with Chris Dias."
+  },
+  {
+   "id": "slsupport",
+   "t": "Sponsor Licence Support",
+   "u": "https://www.sponsorlicencesupport.com",
+   "k": "sponsor licence support suspension revocation plain english guidance workers",
+   "a": "Plain English guidance on sponsor licence suspension and revocation: what it means for your business and your workers, and what to do first."
+  },
+  {
+   "id": "slonline",
+   "t": "sponsorlicence.online",
+   "u": "https://www.sponsorlicence.online",
+   "k": "compliance action plan free tool generator ukvi audit",
+   "a": "A free AI tool that generates a starter UKVI compliance action plan for your organisation. Guidance only, not legal advice."
+  },
+  {
+   "id": "ukinn",
+   "t": "ukinnovator.online",
+   "u": "https://www.ukinnovator.online",
+   "k": "innovator pre-check free tool business concept test innovation viability scalability",
+   "a": "A free AI pre-check that tests a business concept against the innovation, viability and scalability criteria before you spend money on advice."
+  },
+  {
+   "id": "ukvis",
+   "t": "ukvisit.online",
+   "u": "https://www.ukvisit.online",
+   "k": "visit visa documents free tool evidence host application",
+   "a": "A free AI tool that helps visit visa applicants and their UK hosts prepare complete documentation."
+  },
+  {
+   "id": "ukset",
+   "t": "uksettlement.com",
+   "u": "https://www.uksettlement.com",
+   "k": "settlement calculator ilr free tool earned settlement 2026 reforms timeline",
+   "a": "A free settlement calculator covering the 2026 earned settlement reforms and what they mean for your route to indefinite leave to remain."
+  },
+  {
+   "id": "manda",
+   "t": "manda.work",
+   "u": "https://www.manda.work",
+   "k": "merger acquisition deal due diligence sponsor licence checker corporate",
+   "a": "A free first-pass checker for what happens to a sponsor licence in a merger, share sale or asset deal."
+  },
+  {
+   "id": "csign",
+   "t": "Countersigned",
+   "u": "https://www.countersigned.ai",
+   "k": "countersigned supervision five layers audit record signature compliance",
+   "a": "Countersigned is the five-layer supervision process behind our AI-assisted work, ending in a sealed, tamper-evident record and a named solicitor's signature."
+  },
+  {
+   "id": "nlaw",
+   "t": "NativeLaw",
+   "u": "https://www.nativelaw.ai",
+   "k": "nativelaw infrastructure certification marks ai native hybrid brief opinion control",
+   "a": "NativeLaw is the supervision infrastructure and the home of the AI-Native and AI-Hybrid marks. Our own AI-Hybrid declaration is on the public record there."
+  },
+  {
+   "id": "prof",
+   "t": "Professed",
+   "u": "https://www.professed.ai",
+   "k": "professed manifesto declaration thesis line machine lawyer",
+   "a": "Professed is the manifesto: why the line between machine and lawyer matters, and where it sits."
+  },
+  {
+   "id": "lad",
+   "t": "Legalaid",
+   "u": "https://legalaid.dev",
+   "k": "legalaid technology company sister venture builds tools development",
+   "a": "Legalaid is our separate technology company. It builds the free tools and the ventures' sites, keeping the law firm and the technology formally apart."
+  },
+  {
+   "id": "gskw",
+   "t": "Skilled Worker visa (GOV.UK)",
+   "u": "https://www.gov.uk/skilled-worker-visa",
+   "k": "skilled worker visa eligibility salary job offer cos requirements official",
+   "a": "The official Skilled Worker visa guidance: eligibility, the job offer and sponsorship requirement, salary rules and how to apply. Rules and fees change; always check the current page on GOV.UK, and speak to us before relying on it."
+  },
+  {
+   "id": "gspon",
+   "t": "Sponsor an employee (GOV.UK)",
+   "u": "https://www.gov.uk/uk-visa-sponsorship-employers",
+   "k": "sponsor licence employers official apply guidance duties fees",
+   "a": "The official employer sponsorship guidance: applying for a licence, sponsor duties, and assigning Certificates of Sponsorship. Rules and fees change; always check the current page on GOV.UK, and speak to us before relying on it."
+  },
+  {
+   "id": "ginf",
+   "t": "Innovator Founder visa (GOV.UK)",
+   "u": "https://www.gov.uk/innovator-founder-visa",
+   "k": "innovator founder official guidance endorsement apply eligibility",
+   "a": "The official Innovator Founder guidance: endorsement, eligibility, fees and how to apply. Rules and fees change; always check the current page on GOV.UK, and speak to us before relying on it."
+  },
+  {
+   "id": "gilr",
+   "t": "Indefinite leave to remain (GOV.UK)",
+   "u": "https://www.gov.uk/indefinite-leave-to-remain",
+   "k": "ilr indefinite leave settle official routes qualifying period",
+   "a": "The official overview of indefinite leave to remain routes and qualifying periods. Rules and fees change; always check the current page on GOV.UK, and speak to us before relying on it."
+  },
+  {
+   "id": "gsettle",
+   "t": "Settle in the UK (GOV.UK)",
+   "u": "https://www.gov.uk/settle-in-the-uk",
+   "k": "settlement settle official ways routes permanent residence",
+   "a": "The official guide to the ways you can settle in the UK permanently. Rules and fees change; always check the current page on GOV.UK, and speak to us before relying on it."
+  },
+  {
+   "id": "gfam",
+   "t": "Family visas (GOV.UK)",
+   "u": "https://www.gov.uk/uk-family-visa",
+   "k": "family visa partner spouse fiance child parent official apply financial requirement",
+   "a": "The official family visa guidance: joining a partner, spouse, child or parent in the UK, including the financial requirement. Rules and fees change; always check the current page on GOV.UK, and speak to us before relying on it."
+  },
+  {
+   "id": "gvisit",
+   "t": "Standard Visitor visa (GOV.UK)",
+   "u": "https://www.gov.uk/standard-visitor",
+   "k": "visit visitor tourism official six months apply evidence",
+   "a": "The official Standard Visitor guidance: what you can and cannot do on a visit, and how to apply. Rules and fees change; always check the current page on GOV.UK, and speak to us before relying on it."
+  },
+  {
+   "id": "gcit",
+   "t": "British citizenship (GOV.UK)",
+   "u": "https://www.gov.uk/british-citizenship",
+   "k": "citizenship naturalisation naturalization british passport official",
+   "a": "The official routes to British citizenship, including naturalisation after settlement. Rules and fees change; always check the current page on GOV.UK, and speak to us before relying on it."
+  },
+  {
+   "id": "ghcw",
+   "t": "Health and Care Worker visa (GOV.UK)",
+   "u": "https://www.gov.uk/health-care-worker-visa",
+   "k": "health care worker nhs nurse doctor visa official",
+   "a": "The official Health and Care Worker visa guidance for eligible health roles. Note that care workers cannot currently be recruited from overseas. Rules and fees change; always check the current page on GOV.UK, and speak to us before relying on it."
+  },
+  {
+   "id": "ggt",
+   "t": "Global Talent visa (GOV.UK)",
+   "u": "https://www.gov.uk/global-talent",
+   "k": "global talent endorsement leader official arts science tech",
+   "a": "The official Global Talent guidance for leaders and potential leaders in academia, arts and digital technology. Rules and fees change; always check the current page on GOV.UK, and speak to us before relying on it."
+  },
+  {
+   "id": "gstu",
+   "t": "Student visa (GOV.UK)",
+   "u": "https://www.gov.uk/student-visa",
+   "k": "student visa cas university study official",
+   "a": "The official Student visa guidance: CAS, finances and conditions. Rules and fees change; always check the current page on GOV.UK, and speak to us before relying on it."
+  },
+  {
+   "id": "ggrad",
+   "t": "Graduate visa (GOV.UK)",
+   "u": "https://www.gov.uk/graduate-visa",
+   "k": "graduate visa post study work official",
+   "a": "The official Graduate visa guidance for staying in the UK after your studies. Rules and fees change; always check the current page on GOV.UK, and speak to us before relying on it."
+  },
+  {
+   "id": "grtw",
+   "t": "Right to work checks (GOV.UK)",
+   "u": "https://www.gov.uk/check-job-applicant-right-to-work",
+   "k": "right to work check employer share code official",
+   "a": "The official employer guidance on checking a job applicant's right to work, including online share code checks. Rules and fees change; always check the current page on GOV.UK, and speak to us before relying on it."
+  },
+  {
+   "id": "gfees",
+   "t": "Visa fees (GOV.UK)",
+   "u": "https://www.gov.uk/visa-fees",
+   "k": "fees cost home office how much visa application official",
+   "a": "The official Home Office visa fee tables, always the authoritative source for current fees. Rules and fees change; always check the current page on GOV.UK, and speak to us before relying on it."
+  },
+  {
+   "id": "gappeal",
+   "t": "Immigration appeals (GOV.UK)",
+   "u": "https://www.gov.uk/immigration-asylum-tribunal",
+   "k": "appeal tribunal refusal first-tier official challenge decision",
+   "a": "The official guidance on appealing to the First-tier Tribunal against an immigration decision. Rules and fees change; always check the current page on GOV.UK, and speak to us before relying on it."
+  }
+ ]
+}
