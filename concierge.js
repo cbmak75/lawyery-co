@@ -128,8 +128,8 @@
   var CHIPS = [
     ['I’m an employer', 'spl'],
     ['I’m a founder', 'inf'],
-    ['Settlement or ILR', 'gilr'],
-    ['Family or partner visa', 'gfam'],
+    ['Settlement or ILR', 'pers'],
+    ['Family or partner visa', 'pers'],
     ['Our approach to AI', 'ain'],
     ['Fees', 'price'],
     ['Speak to someone', '@book']
@@ -143,7 +143,7 @@
     if (e) say(link(e));
     if (target === 'spl') { var s2 = idx.filter(function (x) { return x.id === 'sserve'; })[0]; if (s2) say(link(s2)); }
     if (target === 'inf') { var i2 = idx.filter(function (x) { return x.id === 'ilaw'; })[0]; if (i2) say(link(i2)); }
-    if (target === 'gilr') { var u2 = idx.filter(function (x) { return x.id === 'ukset'; })[0]; if (u2) say(link(u2)); }
+    if (target === 'pers') { var u2 = idx.filter(function (x) { return x.id === 'ukset'; })[0]; if (u2) say(link(u2)); }
   }
 
   function handleText(q) {
@@ -173,7 +173,7 @@
       '/pinoy-lawyers': 'Kumusta! Ask me anything about visas, settlement or family matters, or pick a route below.',
       '/pricing': 'Our fees are fixed and published. Ask about the cost of anything we do.'
     };
-    return map[p] || 'Welcome to Lawyery. Tell me what brings you here and I will take you to the right page, ours or GOV.UK’s.';
+    return map[p] || 'Welcome to Lawyery. Tell me what brings you here and I will take you to the right page.';
   }
 
   /* ---------- build ---------- */
@@ -192,7 +192,7 @@
     + '<div class="cg-log"></div>'
     + '<div class="cg-chips"></div>'
     + '<form class="cg-form"><input type="text" maxlength="300" placeholder="e.g. ILR after 5 years, licence revoked, spouse visa" aria-label="Ask the concierge"><button type="submit">Go</button></form>'
-    + '<div class="cg-foot">General information from our own pages and GOV.UK, not legal advice. For advice on your matter, speak to a solicitor.</div>';
+    + '<div class="cg-foot">General information from our own pages, not legal advice. For advice on your matter, speak to a solicitor.</div>';
   document.body.appendChild(panel);
 
   log = panel.querySelector('.cg-log');
@@ -221,6 +221,7 @@
   tab.addEventListener('click', openPanel);
   panel.querySelector('.cg-close').addEventListener('click', closePanel);
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closePanel(); });
+  document.addEventListener('click', function (e) { if (!panel.classList.contains('open')) return; if (panel.contains(e.target) || tab.contains(e.target)) return; closePanel(); });
   panel.querySelector('form').addEventListener('submit', function (e) {
     e.preventDefault();
     var q = input.value.trim();
