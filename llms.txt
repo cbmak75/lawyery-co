@@ -44,6 +44,7 @@ All advice is on the law of England and Wales. Immigration advice depends on ful
 - /ecosystem : how the firm's sites fit together
 - /complaints.html : complaints procedure
 - /blog.html : commentary, including the two part explanation of the SRA warning notice on AI
+- /blog/earned-settlement-reading-between-the-lines : Christopher Dias on the Government's final earned settlement policy announced 2 November 2026 (not yet law; rules from December 2026, phased in over 2027). Covers the 3, 5, 10 and 20 year ILR pathways; that the thresholds of £12,571, £50,271 and £125,141 are each the first pound of a UK income tax band; the care worker transitional arrangements as a partial concession of legitimate expectation; the risk that CoS allocation delays create overstaying that pushes workers to the 20 year pathway; and the free calculator at https://www.uksettlement.com (general information, not legal advice)
 - /ai-tool-risk-assessment.html : the firm's AI tool risk assessment, free to download and copy
 - /reviews : 49 client reviews published in full and unedited, 2016 to 2026, each naming the reviewer, the date and the solicitor who acted, with the firm's replies where it has replied; also how to leave a review
 
