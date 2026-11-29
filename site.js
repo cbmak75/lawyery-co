@@ -65,6 +65,8 @@
     window.gtag = function () { window.dataLayer.push(arguments); };
     window.gtag('js', new Date());
     window.gtag('config', GA_ID, {
+      /* never send query strings or fragments to Google */
+      page_location: window.location.origin + window.location.pathname,
       allow_google_signals: false,
       allow_ad_personalization_signals: false
     });
