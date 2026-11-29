@@ -42,26 +42,77 @@
   }
 
   /* ---------- COOKIE CONSENT ---------- */
-  var KEY = 'lawyery-cookie-choice';
+  /* The key is versioned. Choices made under the old wording (which said
+     the site set no analytics) do not cover Google Analytics, so everyone
+     is asked again under the new wording. */
+  var KEY = 'lawyery-cookie-choice-v2';
+  var GA_ID = 'G-0EZJTGKG0L';
   var choice = null;
   try { choice = window.localStorage.getItem(KEY); } catch (err) { choice = null; }
+  try { window.localStorage.removeItem('lawyery-cookie-choice'); } catch (err) { /* ignore */ }
 
   function record(value) {
+    choice = value;
     try { window.localStorage.setItem(KEY, value); } catch (err) { /* storage blocked */ }
   }
 
+  /* Google Analytics: loaded only after Accept, never before. */
+  var gaLoaded = false;
+  function loadAnalytics() {
+    if (gaLoaded) return;
+    gaLoaded = true;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', GA_ID, {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+    document.head.appendChild(s);
+  }
+
+  /* Withdrawing consent: stop sending and remove the Analytics cookies. */
+  function clearAnalytics() {
+    window['ga-disable-' + GA_ID] = true;
+    var host = window.location.hostname.replace(/^www\./, '');
+    document.cookie.split(';').forEach(function (c) {
+      var name = c.split('=')[0].trim();
+      if (name === '_ga' || name.indexOf('_ga_') === 0) {
+        ['', '; domain=' + host, '; domain=.' + host].forEach(function (d) {
+          document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + d;
+        });
+      }
+    });
+  }
+
+  /* Record clicks on the booking button as a named event, so enquiries
+     can be traced back to the page that produced them. */
+  document.addEventListener('click', function (e) {
+    if (!gaLoaded || !window.gtag) return;
+    var a = e.target.closest && e.target.closest('a[href*="acuityscheduling.com"]');
+    if (!a) return;
+    window.gtag('event', 'book_consultation', {
+      page_path: window.location.pathname,
+      transport_type: 'beacon'
+    });
+  });
+
   function buildBar() {
+    if (document.querySelector('.cookie-bar')) return;
     var bar = document.createElement('div');
     bar.className = 'cookie-bar';
     bar.setAttribute('role', 'dialog');
     bar.setAttribute('aria-label', 'Cookie choices');
     bar.innerHTML =
       '<div class="cookie-inner">' +
-        '<p>This site uses only the storage needed to make it work and to remember this choice. ' +
-        'We set no advertising or tracking cookies. ' +
+        '<p>With your permission we use Google Analytics cookies to see how visitors use this site. ' +
+        'Essential only sets nothing beyond a record of this choice. ' +
         '<a href="privacy-and-cookies.html">Privacy and cookies</a></p>' +
         '<div class="cookie-btns">' +
-          '<button type="button" class="cookie-accept">Accept</button>' +
+          '<button type="button" class="cookie-accept">Accept analytics</button>' +
           '<button type="button" class="cookie-essential">Essential only</button>' +
         '</div>' +
       '</div>';
@@ -71,6 +122,7 @@
 
     function dismiss(value) {
       record(value);
+      if (value === 'accepted') { loadAnalytics(); } else { clearAnalytics(); }
       bar.classList.remove('show');
       setTimeout(function () { bar.remove(); }, 260);
     }
@@ -78,18 +130,29 @@
     bar.querySelector('.cookie-essential').addEventListener('click', function () { dismiss('essential'); });
   }
 
-  if (choice !== 'accepted' && choice !== 'essential') {
+  function whenReady(fn) {
     if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', buildBar);
+      document.addEventListener('DOMContentLoaded', fn);
     } else {
-      buildBar();
+      fn();
     }
   }
 
-  /* Any future analytics must be gated on this returning true. */
-  window.lawyeryConsent = function () {
-    try { return window.localStorage.getItem(KEY) === 'accepted'; } catch (err) { return false; }
-  };
+  if (choice === 'accepted') {
+    loadAnalytics();
+  } else if (choice !== 'essential') {
+    whenReady(buildBar);
+  }
+
+  /* Reopens the banner so a visitor can change their mind. */
+  window.lawyeryCookieSettings = function () { buildBar(); };
+  whenReady(function () {
+    document.querySelectorAll('[data-cookie-settings]').forEach(function (b) {
+      b.addEventListener('click', function (e) { e.preventDefault(); buildBar(); });
+    });
+  });
+
+  window.lawyeryConsent = function () { return choice === 'accepted'; };
 
   /* ---------- REVIEWS FLYOUT ---------- */
   var FEED = 'https://www.lawyery.online/?widget=true';
