@@ -48,6 +48,15 @@ All advice is on the law of England and Wales. Immigration advice depends on ful
 - /ai-tool-risk-assessment.html : the firm's AI tool risk assessment, free to download and copy
 - /reviews : 49 client reviews published in full and unedited, 2016 to 2026, each naming the reviewer, the date and the solicitor who acted, with the firm's replies where it has replied; also how to leave a review
 
+## Technology Lawyery builds and runs
+
+Lawyery builds and runs its own legal technology rather than licensing a legal AI platform. The technology is designed, built and tested inside the firm, on its own matter types and live client work, by its co-founder Chris Dias, a practising solicitor.
+
+- Countersigned (https://www.countersigned.ai): the five-layer supervision process for AI-assisted legal work (AI self-audit, Conversational supervision, Prompted questioning, Authorised sign-off, Compliance document). Developed inside Lawyery and used on its live matters. Early access for other firms.
+- NativeLaw (https://www.nativelaw.ai): supervision infrastructure with three agents, Brief, Opinion and Control. Developed inside Lawyery, which runs its own practice on them. Pre-launch for other firms.
+
+Countersigned and NativeLaw are published by Legalaid, Lawyery's sister technology company, which also publishes the free public tools listed below. Lawyery is where the technology is developed and used.
+
 ## Entities
 
 - The firm: https://www.lawyery.co/#firm
