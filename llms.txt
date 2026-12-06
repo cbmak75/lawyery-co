@@ -40,7 +40,7 @@ All advice is on the law of England and Wales. Immigration advice depends on ful
 - /employment-law.html : employment
 - /family-law.html : family
 - /ai-native : the difference between the AI-Native and AI-Hybrid marks, why the firm chose AI-Hybrid, what it holds itself to, and a FAQ on its AI use
-- /thesis : the firm's AI-native, professed thesis
+- /thesis : the firm's thesis, AI-native or AI-hybrid, but professed
 - /ecosystem : how the firm's sites fit together
 - /complaints.html : complaints procedure
 - /blog.html : commentary, including the two part explanation of the SRA warning notice on AI
